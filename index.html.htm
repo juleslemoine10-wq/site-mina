@@ -1,0 +1,187 @@
+<!DOCTYPE html>
+<html lang="fr"><head>
+<meta http-equiv="content-type" content="text/html; charset=UTF-8">
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#fff5f8">
+<title>Joyeux anniversaire Mina ❤️</title>
+<style>
+:root{--rose:#e8688f;--rose-dark:#c93f6c;--pink-soft:#fde4ec;--text:#6b2a42;--text-soft:#8a4a62}
+*{box-sizing:border-box}
+[hidden]{display:none!important}
+body{margin:0;background:radial-gradient(ellipse at 50% 0%,#ffe3ec,#fff5f8 50%,#ffffff 100%);color:var(--text);font-family:Georgia,'Times New Roman',serif;min-height:100svh}
+body:before{content:"";position:fixed;inset:0;pointer-events:none;opacity:.35;background-image:radial-gradient(#f7bdd0 1px,transparent 1px);background-size:35px 35px}
+.page{min-height:100svh;display:flex;align-items:center;justify-content:center;padding:30px 18px;position:relative;animation:in .5s ease both}
+@keyframes in{from{opacity:0;transform:translateY(14px)}to{opacity:1;transform:none}}
+.panel{width:min(680px,100%);text-align:center;padding:clamp(28px,6vw,58px) clamp(20px,6vw,58px);border:1px solid #f3b6c9;border-radius:28px;background:linear-gradient(145deg,#ffffff,#fff0f5);box-shadow:0 25px 70px #e8688f26,inset 0 1px 0 #fff;position:relative;overflow:hidden}
+.panel:before{content:"";position:absolute;inset:10px;border:1px solid #f9d3df;border-radius:20px;pointer-events:none}
+.eyebrow{letter-spacing:.25em;text-transform:uppercase;color:var(--rose);font:11px Arial,sans-serif;margin:0 0 22px}
+h1{font-size:clamp(40px,9vw,76px);line-height:1.04;font-weight:normal;margin:0 0 20px}
+h2{font-size:clamp(30px,7vw,52px);font-weight:normal;line-height:1.12;margin:0 0 22px}
+p{font-size:clamp(18px,3.2vw,22px);line-height:1.75;color:var(--text-soft);margin:14px auto;max-width:560px}
+.rose{font-size:52px;display:block;margin:0 auto 18px;filter:drop-shadow(0 5px 12px #e8688f55)}
+.rule{width:90px;height:1px;background:linear-gradient(90deg,transparent,var(--rose),transparent);margin:28px auto}
+.btn{display:inline-block;border:1px solid var(--rose);background:linear-gradient(135deg,#f07da0,var(--rose-dark));color:#fff;border-radius:999px;padding:15px 28px;font:16px Arial,sans-serif;cursor:pointer;box-shadow:0 8px 22px #e8688f55;margin-top:24px;transition:transform .15s,filter .2s}
+.btn:hover{filter:brightness(1.07);transform:translateY(-2px)}
+.btn:focus-visible{outline:3px solid #f9a8c4;outline-offset:3px}
+.heartline{color:var(--rose);letter-spacing:.5em;font-size:17px}
+.final-question{color:var(--rose-dark)}
+.actions{display:flex;justify-content:center;gap:12px;flex-wrap:wrap}
+.actions .btn{margin-top:10px}
+#yes{font-size:18px;padding:16px 38px}
+#no{background:#fff;border-color:#f0a9c0;color:var(--rose-dark);box-shadow:none}
+#no:hover{background:var(--pink-soft)}
+#answer{display:none;margin-top:26px;font-size:clamp(20px,5vw,28px);color:var(--rose-dark);line-height:1.4}
+#answer.show{display:block}
+.small{font:12px Arial,sans-serif;color:#b9708a;margin-top:24px}
+.dots{display:flex;justify-content:center;gap:7px;margin-top:26px}
+.dots i{width:8px;height:8px;border-radius:50%;background:#f3c3d2}
+.dots i.on{background:var(--rose)}
+.petal{position:fixed;top:-30px;z-index:20;pointer-events:none;animation:fall linear forwards;font-size:20px;opacity:.9}
+@keyframes fall{to{transform:translate3d(var(--drift),110vh,0) rotate(540deg);opacity:0}}
+@media(max-width:480px){.panel{border-radius:22px}}
+@media(prefers-reduced-motion:reduce){*,*:before,*:after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+
+<main>
+<section class="page" id="p0">
+ <div class="panel">
+  <span class="rose">🌹</span>
+  <p class="eyebrow">Une petite surprise rien que pour toi</p>
+  <h1>Joyeux anniversaire<br><span style="color:var(--rose)">Mina</span></h1>
+  <div class="rule"></div>
+  <p>J'avais envie de t'offrir quelque chose d'un peu différent…<br>Alors j'ai préparé ces quelques pages, juste pour toi.</p>
+  <div class="heartline">♥ &nbsp; ♥ &nbsp; ♥</div>
+  <button type="button" class="btn" data-next="">Découvrir la suite ♡</button>
+ </div>
+</section>
+
+<section class="page" id="p1" hidden="">
+ <div class="panel">
+  <span class="rose">❤️</span>
+  <p class="eyebrow">Quelques mots pour toi</p>
+  <h2>Tu es une belle surprise dans ma vie</h2>
+  <p>Depuis cet été, depuis le jour où nos chemins se sont croisés, tu as pris une place toute particulière dans mes pensées. Je repense souvent à nos soirées passées ensemble, à ces moments où l'on sortait le soir et où, sans forcément m'en rendre compte, j'étais simplement heureux d'être avec toi.</p>
+  <button type="button" class="btn" data-next="">Suivant ♡</button>
+ </div>
+</section>
+
+<section class="page" id="p2" hidden="">
+ <div class="panel">
+  <span class="rose">🌸</span>
+  <p class="eyebrow">Ce que je n'ai jamais osé dire</p>
+  <p>Je te trouvais déjà vraiment très belle, mais je n'ai jamais vraiment osé te le dire. Peut-être par nonchalance, peut-être parce que j'avais peur de ne pas trouver les bons mots… Alors aujourd'hui, j'avais envie de te le dire : tu es magnifique, et pas seulement pour ton apparence. J'aime aussi ta façon d'être, ton sourire et la personne que tu es.</p>
+  <button type="button" class="btn" data-next="">Suivant ♡</button>
+ </div>
+</section>
+
+<section class="page" id="p3" hidden="">
+ <div class="panel">
+  <span class="rose">✨</span>
+  <p class="eyebrow">Et la suite</p>
+  <p>Au fil du temps, je me suis rendu compte que tu comptais de plus en plus pour moi. Je ne sais pas exactement ce que l'avenir nous réserve, mais j'aimerais beaucoup qu'on puisse continuer à partager des soirées, des rires et plein de beaux moments ensemble.</p>
+  <button type="button" class="btn" data-next="">Suivant ♡</button>
+ </div>
+</section>
+
+<section class="page" id="p4" hidden="">
+ <div class="panel">
+  <span class="rose">🎁</span>
+  <p class="eyebrow">Ton cadeau</p>
+  <p>Pour ton anniversaire, je voulais donc t'offrir quelque chose de personnel, et surtout te dire ce que je n'ai pas toujours réussi à exprimer en face de toi. ❤️</p>
+  <button type="button" class="btn" data-next="">J'ai une question…</button>
+ </div>
+</section>
+
+<section class="page" id="p5" hidden="">
+ <div class="panel">
+  <span class="rose">💌</span>
+  <p class="eyebrow">Et maintenant…</p>
+  <h2 class="final-question">Mina,<br>veux-tu être ma copine ?</h2>
+  <p>Peu importe ta réponse, je voulais te le demander d'une façon qui soit à la hauteur de ce que tu représentes pour moi. ❤️</p>
+  <div class="rule"></div>
+  <div class="actions">
+   <button type="button" class="btn" id="yes">OUI ❤️</button>
+   <button type="button" class="btn" id="no">J'ai besoin d'un peu de temps</button>
+  </div>
+  <div id="answer" role="status" aria-live="polite"></div>
+  <div class="small">Avec toute ma tendresse 🌹</div>
+ </div>
+</section>
+
+<section class="page" id="p6" hidden="">
+ <div class="panel">
+  <span class="rose">💖</span>
+  <p class="eyebrow">Le plus beau des cadeaux</p>
+  <h2 class="final-question">Merci mon cœur !</h2>
+  <p>Tu n’imagines pas à quel point ton oui me fait plaisir. ❤️</p>
+  <button type="button" class="btn" data-next="">Suivant ♡</button>
+ </div>
+</section>
+
+<section class="page" id="p7" hidden="">
+ <div class="panel">
+  <span class="rose">🌹</span>
+  <p>Tu viens de faire de moi l’homme le plus heureux du monde, et je crois que je ne pourrais pas avoir un plus beau cadeau.</p>
+  <button type="button" class="btn" data-next="">Suivant ♡</button>
+ </div>
+</section>
+
+<section class="page" id="p8" hidden="">
+ <div class="panel">
+  <span class="rose">💞</span>
+  <p>J’ai envie de profiter de chaque instant avec toi, de continuer à rire, à partager de belles soirées et à construire plein de souvenirs ensemble.</p>
+  <button type="button" class="btn" data-next="">Suivant ♡</button>
+ </div>
+</section>
+
+<section class="page" id="p9" hidden="">
+ <div class="panel">
+  <span class="rose">💗</span>
+  <p>Je suis vraiment heureux que notre histoire puisse commencer. Merci d’être toi, mon cœur. ❤️</p>
+  <div class="heartline">♥ &nbsp; ♥ &nbsp; ♥</div>
+  <h2 style="color:var(--rose);margin:18px 0 0">À nous deux, mon cœur. 🌹</h2>
+ </div>
+</section>
+</main>
+
+<script>
+var pages=Array.prototype.slice.call(document.querySelectorAll('.page'));
+var current=0;
+function show(i){
+ pages[current].hidden=true;
+ current=i;
+ pages[current].hidden=false;
+ window.scrollTo(0,0);
+}
+function petals(count){
+ var symbols=['🌹','♥','🌸','💗'];
+ for(var i=0;i<count;i++){
+  var el=document.createElement('span');
+  el.className='petal';
+  el.textContent=symbols[Math.floor(Math.random()*symbols.length)];
+  el.style.left=Math.random()*100+'vw';
+  el.style.setProperty('--drift',(Math.random()*180-90)+'px');
+  el.style.animationDuration=(5+Math.random()*5)+'s';
+  document.body.appendChild(el);
+  (function(e){setTimeout(function(){e.remove();},11000);})(el);
+ }
+}
+Array.prototype.forEach.call(document.querySelectorAll('[data-next]'),function(b){
+ b.addEventListener('click',function(){show(current+1);});
+});
+document.getElementById('yes').addEventListener('click',function(){
+ show(6);
+ petals(45);
+});
+document.getElementById('no').addEventListener('click',function(){
+ var a=document.getElementById('answer');
+ a.textContent='Bien sûr. Prends le temps qu’il te faut, je respecterai ta réponse. ❤️';
+ a.classList.add('show');
+});
+</script>
+
+
+</body></html>
